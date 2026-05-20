@@ -1,0 +1,15 @@
+[
+    {
+        "rule_name": "Block ICMP",
+        "protocol": "ICMP",
+        "action": "BLOCK",
+        "description": "Blocks ping packets"
+    },
+    {
+        "rule_name": "Allow Web Traffic",
+        "protocol": "TCP",
+        "port": 80,
+        "action": "ALLOW",
+        "description": "Allows HTTP traffic"
+    }
+]
